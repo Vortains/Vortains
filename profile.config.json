@@ -2,7 +2,7 @@
   "$schema": "./profile.schema.json",
   "profile": {
     "name": "Your Name",
-    "username": "yourusername",
+    "username": "Vortains",
     "headline": "AI Engineer & Product Builder",
     "affiliation": "Your University or Company",
     "location": "City, Country",
@@ -67,7 +67,7 @@
     }
   ],
   "activity": {
-    "enabled": false,
+    "enabled": true,
     "limit": 6
   },
   "appearance": {
