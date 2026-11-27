@@ -191,3 +191,9 @@ Created by [Wildan Syukri Niam](https://github.com/wildanniam). The original des
 ## License
 
 [MIT](./LICENSE). You can use, modify, and publish your generated profile. A star or attribution is appreciated, but not required.
+
+## Recent Activity
+
+<!-- AUTO:ACTIVITY:START -->
+_Recent public activity will appear here after the workflow runs._
+<!-- AUTO:ACTIVITY:END -->
