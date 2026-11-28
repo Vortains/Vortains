@@ -195,5 +195,5 @@ Created by [Wildan Syukri Niam](https://github.com/wildanniam). The original des
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-_Recent public activity will appear here after the workflow runs._
+_No recent public activity was found._
 <!-- AUTO:ACTIVITY:END -->
