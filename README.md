@@ -10,7 +10,9 @@ AI student at IPB University, Bogor. Google Student Ambassador. Building agents,
 
 ## > CONTRIBUTIONS, REIMAGINED
 
-![contributions](contributions.svg)
+![contribution city](contribution-city.svg)
+
+![activity](activity.svg)
 
 ## > LOADOUT
 
